@@ -99,6 +99,11 @@ open ".build/audio-check/Spatial Bridge Audio Check.app"
 
 Отчёт появится рядом с тестовым приложением. Этот тест не измеряет воспринимаемый пространственный эффект и отслеживание движений головы.
 
+## Contributors
+
+- **Codex (OpenAI)** — автор программы Spatial Bridge. Разработал интерфейс macOS, автоматический выбор источника, фоновый режим и настройки запуска по заданию [@tepRuslan](https://github.com/tepRuslan).
+- **[shevlfs](https://github.com/shevlfs)** — автор [Spatial Relay](https://github.com/shevlfs/spatial-relay), на котором основан аудиодвижок Spatial Bridge.
+
 ## Лицензия
 
-Проект распространяется по [лицензии MIT](LICENSE). В основе аудиодвижка — [Spatial Relay](https://github.com/shevlfs/spatial-relay) автора shevlfs. [Авторство и изменения](NOTICE.txt)
+Проект распространяется по [лицензии MIT](LICENSE). [Авторство и изменения](NOTICE.txt)
