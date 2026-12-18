@@ -1,0 +1,4 @@
+module CaptureBridge {
+    header "AudioCaptureBridge.h"
+    export *
+}
