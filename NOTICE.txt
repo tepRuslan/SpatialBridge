@@ -1,0 +1,25 @@
+Spatial Bridge 0.4.0 — automatic app-audio relay for macOS and AirPods.
+
+Audio engine and its original regression tests are derived from Spatial Relay
+by shevlfs, used under the MIT License (included in LICENSE):
+https://github.com/shevlfs/spatial-relay
+Upstream revision: 3c7fe4dbb19d4530a9e185265f6177e4091bccaa
+
+Local modifications include:
+- Automatic active-audio discovery and helper grouping by application bundle.
+- Deterministic source selection, retaining the current active source and
+  preferring the foreground or a stable candidate when multiple apps play.
+- Automatic start, recovery after silence, output changes, failures and sleep.
+- Dock and menu-bar operation, left/right mouse actions, launch preferences and per-user login item support.
+- Russian application menus and offline formatted user guide.
+- PCM format and timestamp validation, regression coverage, and ad-hoc signed native application packaging.
+
+This is an independent local project, unrelated to WaveCast, Apple, Spotify,
+or Yandex. No code or paid components from WaveCast are included.
+
+All included code and local modifications are provided under the MIT License.
+
+Dock artwork
+Original icon created with the built-in ImageGen tool using the in-ear fit and spatial-audio graphics on https://www.apple.com/airpods-pro/ and the supplied optical-wave reference. Apple reference artwork is not bundled. The 1024-pixel master is Resources/AppIcon.png.
+Final image-generation prompt:
+Refine the Spatial Bridge macOS Dock icon in image 1 (edit target). Keep its light silver/white Apple-like rounded-square tile, recognizable graphite side-profile head, white AirPod realistically seated in the near ear, restrained grayscale subject. Image 2, the supplied Apple AirPods Pro webpage screenshot, is the exact visual EFFECT reference. Ignore all text, web UI and overlays. Replace the big spaced pearl-dot necklace completely with the screenshot's prismatic acoustic wave: a liquid-glass, nearly circular thin concentric sound ripple surrounding the entire silhouette, at the outer sides, below the jaw and above the crown, like a translucent acoustic bubble around the listener. A very thin crisp inner ring and a slightly wider soft outer glass rim with delicate refractive fringes of cyan, magenta, and pale golden yellow, tiny intermittent wavelet texture along the rim, very subtly breaking into fine particles at the flanks. Irregular optical refraction, light on white, elegant and luminous. This is one continuous, optically delicate sound field around the person, not an antenna sitting on the head. Place the profile clearly INSIDE the open center so a narrow margin of air separates the head and rim. Keep the well-seated AirPod and the face outline prominent at 32px. Rich clean graphite silhouette, physically plausible ear. No standalone large dots, no flat rainbow bands, no Wi-Fi arcs, no neon glow, no huge black shapes beyond the head. The rest of the icon is strictly grayscale; just the fine optical edges pick up the reference's color. A finished personal macOS Dock logo, perfectly square canvas, transparent outside the continuous-corner tile with ~8 percent margin. No letters, navigation, lettering or Apple mark.
